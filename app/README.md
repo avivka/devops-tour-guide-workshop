@@ -1,13 +1,5 @@
 # gitops-app-demo
 
-[![CI pipeline](https://github.com/yaronpri/gitops-app-demo/actions/workflows/onPush.yaml/badge.svg)](https://github.com/yaronpri/gitops-app-demo/actions/workflows/onPush.yaml)
-
-## About
-This repo is part of three GitOps CI/CD demo repos:
-- [IaC repo](https://github.com/yaronpri/gitops-iac-demo)
-- [App repo](https://github.com/yaronpri/gitops-app-demo)
-- [ArgoCD repo](https://github.com/yaronpri/gitops-argocd-demo)
-
 This App repo contains a sample GO application which being containerize and pushed to ACR after every git pushusing GitHub Actions.
 
 The GitHub Action also perform the following steps:
